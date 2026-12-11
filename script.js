@@ -220,6 +220,25 @@
 
   document.querySelectorAll("[data-carousel]").forEach(initCarousel);
 
+  document.querySelectorAll("[data-device-switch]").forEach((switcher) => {
+    const media = switcher.parentElement;
+    const buttons = [...switcher.querySelectorAll("[data-device]")];
+    const panels = [...media.querySelectorAll("[data-device-panel]")];
+
+    function showDevice(id) {
+      buttons.forEach((button) => {
+        button.setAttribute("aria-pressed", String(button.dataset.device === id));
+      });
+      panels.forEach((panel) => {
+        panel.hidden = panel.dataset.devicePanel !== id;
+      });
+    }
+
+    buttons.forEach((button) => {
+      button.addEventListener("click", () => showDevice(button.dataset.device));
+    });
+  });
+
   function openLightbox(button) {
     lastFocus = document.activeElement;
     lightboxImage.src = button.dataset.lightbox;

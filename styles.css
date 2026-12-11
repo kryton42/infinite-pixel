@@ -580,10 +580,50 @@ h3 {
   display: none;
 }
 
+.showcase-media {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+
+.device-switch {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.device-switch button {
+  appearance: none;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--muted);
+  border-radius: 999px;
+  padding: 7px 14px;
+  font: inherit;
+  font-weight: 700;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: color var(--transition), border-color var(--transition), background var(--transition);
+}
+
+.device-switch button[aria-pressed="true"] {
+  color: var(--text);
+  border-color: color-mix(in srgb, var(--frame-accent, var(--blue)) 55%, transparent);
+  background: color-mix(in srgb, var(--frame-accent, var(--blue)) 16%, transparent);
+}
+
+.device-switch button:hover {
+  color: var(--text);
+}
+
 .carousel {
   display: grid;
   gap: 10px;
   min-width: 0;
+}
+
+.carousel[hidden] {
+  display: none;
 }
 
 .carousel-frame {

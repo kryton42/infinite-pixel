@@ -23,8 +23,8 @@ Site: https://infinite-pixel.com
 ```
 Tired of guessing meeting times across time zones?
 
-Time Bridge ranks fair slots for everyone — cards, timeline, or globe.
-Free on iPhone. Optional Pro. No account. No tracking.
+Time Bridge ranks fair slots, keeps World Clocks on Home, and converts any date.
+Built for iPhone and iPhone Duo. Free. Optional Pro. No account. No tracking.
 
 https://infinite-pixel.com/#card-timebridge
 ```
@@ -33,7 +33,7 @@ https://infinite-pixel.com/#card-timebridge
 
 ```
 Plan a fair meeting time across time zones — without spreadsheets.
-Time Bridge is free on iPhone.
+Time Bridge is free on iPhone and iPhone Duo.
 https://apps.apple.com/us/app/time-bridge/id6762327763
 ```
 
@@ -51,9 +51,10 @@ I built a free iPhone app for fair meeting times across time zones
 I got tired of the “what time is that for you?” dance when people are in 3+ countries.
 
 Time Bridge lets you:
-• convert one known meeting time for everyone
-• or get ranked “best times” by comfort/fairness
-• save templates for regular groups
+• convert one known meeting time for everyone, or rank fair slots
+• keep World Clocks on Home — digital or analogue, free
+• on iPhone Duo, unfolded Home adds a clock grid and Coming Up
+• check a past or future date in Time Converter, then copy, share, or plan
 
 Free to download, optional one-time Pro, no account, data stays on device.
 
@@ -82,13 +83,13 @@ Plan meetings across time zones without guesswork. Suggest Best Times ranks kind
 ```
 Coordinate across time zones without the spreadsheet headache.
 
-Time Bridge helps you plan a known meeting time for everyone — or use Suggest Best Times to rank fair options across cards, a timeline, or the globe.
+Time Bridge helps you plan a known meeting time for everyone — or use Suggest Best Times to rank fair options across cards, a timeline, or the globe. World Clocks stay on Home. It is built for iPhone and iPhone Duo: the folded cover stays a single column, and unfolded landscape Home adds a clock grid and Coming Up. Time Converter can check any date.
 
-• Plan a Meeting — everyone’s local time at a glance
-• Suggest Best Times ranked by comfort and fairness
-• Templates for groups you meet with often
-• Time Converter with scrub timeline
-• Lock Screen Live Activities with Pro
+• Plan a Meeting and Suggest Best Times
+• World Clocks — digital or analogue, free
+• iPhone Duo unfolded Home adds a clock grid and Coming Up
+• Time Converter for any date, then copy, share, or plan
+• Calendar, reminders, and Lock Screen with Pro
 
 Free to download. Optional one-time Pro unlock — no subscription.
 No account. No tracking. Privacy at the core.
@@ -112,9 +113,9 @@ Offload the card. Prove it copied.
 
 DitCopy for Mac:
 • up to 4 destinations at once
-• MD5 / byte-for-byte verify
-• live speed graph
-• PDF reports for handoff
+• Backup Safety Summary for each drive
+• presets and a queue for the next card
+• optional project / date / camera / card folders
 
 $14.99 one-time on the Mac App Store.
 https://infinite-pixel.com/#card-ditcopy
@@ -135,10 +136,10 @@ If you’ve ever babysat Finder copies on set, this might help.
 
 DitCopy is a native Mac app for:
 • copying to up to four drives in one pass
-• MD5 or byte-for-byte verification
-• live speed graph
-• PDF reports for client/archive handoff
-• iPhone/iPad USB media import
+• a Backup Safety Summary that says what each destination did
+• presets and a queue for the next card
+• optional Project / Shoot Date / Camera / Card folders
+• choosing which iPhone or iPad items to copy
 
 Built for DITs, photographers, and videographers. One-time Mac App Store purchase.
 
@@ -159,7 +160,7 @@ Verified multi-drive copy
 **Promotional text**
 
 ```
-Professional card offloads with up to four destinations, live speed, checksums, and PDF reports. Built for DITs, photographers, and videographers. One-time purchase.
+Professional card offloads with up to four destinations, a Backup Safety Summary, presets, and a job queue. Built for DITs, photographers, and videographers. One-time purchase.
 ```
 
 **Description opener**
@@ -167,13 +168,13 @@ Professional card offloads with up to four destinations, live speed, checksums, 
 ```
 Offload the card. Prove it copied.
 
-DitCopy is a native macOS app for safe, verified file copying — built for DITs, photographers, and videographers who need redundant backups and clear documentation.
+DitCopy is a native macOS app for safe, verified file copying — built for DITs, photographers, and videographers who need redundant backups and a plain answer on each drive.
 
 • Copy to up to four drives at once
-• MD5 or byte-for-byte verification
-• Pull media from iPhone over USB
-• Live speed graph while you copy
-• PDF reports for client handoffs
+• Backup Safety Summary for each destination
+• Presets and a queue for the next card
+• Organise into project, date, camera, and card folders
+• Choose iPhone items, with an iCloud Photos note
 
 One-time purchase. No subscription. No tracking.
 
